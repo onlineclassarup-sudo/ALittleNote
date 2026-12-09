@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6eee7">
+  <meta name="description" content="Write a little letter, make it yours, and send it to someone you love.">
+  <title>Dear, little letter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{font-family:'DM Sans',sans-serif;color:#302b29;background:#f6eee7;font-synthesis:none;text-rendering:optimizeLegibility;--ink:#302b29;--muted:#81766f;--line:#e9dfd6;--accent:#b85f54;--paper:#fffdf9}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 12% 9%,#fff9ef 0,transparent 31%),radial-gradient(ellipse at 91% 87%,#eadfd9 0,transparent 32%),#f6eee7}button,input,textarea,select{font:inherit}button{cursor:pointer}.shell{width:min(1120px,100% - 40px);margin:auto;padding:28px 0 42px}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:34px}.brand{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;letter-spacing:.02em}.brand-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:12px;background:#f0d7ca;color:#a45148;font-size:19px}.top-note{color:var(--muted);font-size:12px}.intro{max-width:660px;margin:0 auto 29px;text-align:center}.eyebrow{color:var(--accent);font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}.intro h1{margin:10px 0 8px;font:400 clamp(38px,6vw,63px)/1.02 'DM Serif Display',serif;letter-spacing:-.035em}.intro p{margin:0;color:var(--muted);font-size:14px;line-height:1.7}.workspace{display:grid;grid-template-columns:minmax(290px,.85fr) minmax(390px,1.15fr);align-items:start;gap:24px}.panel,.preview-wrap{border:1px solid #fff9;border-radius:22px;background:#fff9f3c9;box-shadow:0 16px 55px #6046310d}.panel{padding:23px}.panel-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}.panel-heading h2{margin:0;font-size:14px}.step{color:#aa9a8d;font-size:11px}.field{display:grid;gap:7px;margin:0 0 15px}.field label{font-size:11px;font-weight:700;color:#5e554f}.field input,.field textarea,.field select{width:100%;border:1px solid var(--line);border-radius:11px;outline:none;background:#fffdf9;color:var(--ink);padding:11px 12px;font-size:13px;transition:border-color .15s,box-shadow .15s}.field input:focus,.field textarea:focus,.field select:focus{border-color:#c98779;box-shadow:0 0 0 3px #c987791c}.field textarea{min-height:154px;resize:vertical;line-height:1.65}.field input::placeholder,.field textarea::placeholder{color:#b4a9a0}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}.themes{display:flex;gap:8px}.theme{width:32px;height:32px;border:2px solid #fff;border-radius:50%;box-shadow:0 0 0 1px #e4d8cf;transition:transform .15s,box-shadow .15s}.theme:hover{transform:translateY(-2px)}.theme[aria-pressed=true]{box-shadow:0 0 0 2px var(--accent)}.theme[data-theme=rose]{background:#f5dfe0}.theme[data-theme=lavender]{background:#e8e1f3}.theme[data-theme=sea]{background:#deece8}.theme[data-theme=sun]{background:#f5e9c9}.theme-label{margin-bottom:8px;color:#5e554f;font-size:11px;font-weight:700}.editor-actions{display:flex;gap:9px;margin-top:18px}.button{min-height:43px;border:0;border-radius:12px;padding:0 16px;font-size:12px;font-weight:700;transition:transform .15s,filter .15s}.button:hover{transform:translateY(-1px);filter:brightness(.98)}.button-primary{flex:1;background:#a95349;color:white;box-shadow:0 7px 18px #a9534925}.button-secondary{background:#f1e7df;color:#61534c}.preview-wrap{position:sticky;top:18px;padding:19px}.preview-label{display:flex;align-items:center;justify-content:space-between;margin:1px 3px 14px;color:#887b72;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.live-dot{display:inline-flex;align-items:center;gap:6px;letter-spacing:0;text-transform:none;font-weight:500}.live-dot:before{content:'';width:6px;height:6px;border-radius:50%;background:#79a287}.letter-card{--paper:#fffdf9;--letter-accent:#bb756d;--letter-wash:#f5dfe0;position:relative;min-height:430px;overflow:hidden;border:1px solid #eee6dc;border-radius:15px;background:var(--paper);box-shadow:0 9px 28px #55463812}.letter-card:before{position:absolute;inset:0 0 auto;height:9px;background:var(--letter-accent);content:''}.letter-card[data-theme=lavender]{--letter-accent:#887aa8;--letter-wash:#ece7f4;--paper:#fdfbff}.letter-card[data-theme=sea]{--letter-accent:#648d84;--letter-wash:#e5efeb;--paper:#fbfefc}.letter-card[data-theme=sun]{--letter-accent:#b58d45;--letter-wash:#f5edd8;--paper:#fffdf6}.letter-inner{padding:35px clamp(23px,5vw,47px) 28px}.letter-ornament{display:grid;place-items:center;width:43px;height:43px;margin:0 auto 22px;border-radius:50%;background:var(--letter-wash);color:var(--letter-accent);font-size:20px}.to-line{margin:0 0 18px;color:#72665e;text-align:center;font-size:12px}.letter-title{margin:0 0 18px;text-align:center;color:#342b29;font:400 clamp(26px,3vw,34px)/1.15 'DM Serif Display',serif}.letter-copy{min-height:92px;color:#534943;font-size:13px;line-height:1.9;white-space:pre-wrap;overflow-wrap:anywhere}.letter-copy.handwritten{font-family:Kalam,cursive;font-size:16px;line-height:1.8}.letter-signoff{margin:22px 0 0;color:#75675d;font:italic 17px 'DM Serif Display',serif;text-align:right}.letter-foot{margin:27px 0 0;padding-top:13px;border-top:1px solid #eee7df;color:#a69a90;text-align:center;font-size:9px;letter-spacing:.1em;text-transform:uppercase}.share-panel{display:none;margin-top:13px;padding:12px;border:1px solid #e8dfd7;border-radius:12px;background:#fffdf9}.share-panel.show{display:block}.share-panel p{margin:0 0 9px;color:#665a52;font-size:11px;line-height:1.5}.link-row{display:flex;gap:7px}.link-row input{min-width:0;flex:1;border:1px solid var(--line);border-radius:9px;padding:9px;color:#74685f;font-size:10px}.link-row button{border:0;border-radius:9px;background:#f0e5dc;padding:0 12px;color:#5b4c44;font-size:10px;font-weight:700}.privacy{margin:13px 3px 0;color:#92867d;font-size:10px;line-height:1.55}.toast{position:fixed;left:50%;bottom:22px;z-index:5;transform:translate(-50%,15px);padding:11px 16px;border-radius:12px;background:#302b29;color:#fff;font-size:12px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}.toast.show{transform:translate(-50%,0);opacity:1}.reader-shell{width:min(680px,100% - 36px);margin:7vh auto}.reader-card{border:1px solid #fff;border-radius:22px;background:#fff9f3;padding:clamp(28px,7vw,62px);box-shadow:0 25px 85px #60463116}.reader-card .letter-card{min-height:0}.reader-back{display:block;margin:20px auto 0;border:0;background:transparent;color:#786960;font-size:12px;text-decoration:underline;text-underline-offset:3px}.empty-state{text-align:center;padding:24px}.empty-state h1{font:400 38px 'DM Serif Display',serif}.empty-state p{color:var(--muted);font-size:14px;line-height:1.7}.hidden{display:none!important}
+    @media(max-width:780px){.shell{width:min(600px,100% - 28px);padding-top:18px}.topbar{margin-bottom:27px}.top-note{max-width:130px;text-align:right;line-height:1.4}.intro{margin-bottom:22px}.workspace{grid-template-columns:1fr;gap:15px}.panel{order:1;padding:19px}.preview-wrap{position:static;order:2;padding:14px}.letter-card{min-height:370px}.letter-inner{padding-top:30px}.letter-copy{min-height:70px}.field textarea{min-height:125px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+.letter-card{--letter-ink:#534943}.letter-title,.letter-copy,.letter-signoff{color:var(--letter-ink)}.letter-copy{font-size:14px}.letter-copy.serif{font-family:'DM Serif Display',serif}.letter-copy.handwritten{font-family:Kalam,cursive}.letter-copy.sans{font-family:'DM Sans',sans-serif}.letter-copy.mono{font-family:'Courier New',monospace}.letter-copy.lined{background:repeating-linear-gradient(to bottom,transparent 0,transparent 29px,#c9b9ae55 30px);background-position:0 4px}.letter-ornament:empty{display:none}.customize{margin-top:17px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:11px 0}.customize summary{display:flex;justify-content:space-between;cursor:pointer;list-style:none;color:#5e554f;font-size:11px;font-weight:700}.customize summary::-webkit-details-marker{display:none}.customize[open] summary{margin-bottom:13px}.customize[open] summary span{transform:rotate(45deg)}.customize summary span{font-size:16px;transition:transform .15s}.custom-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.custom-grid .field{margin-bottom:12px}.custom-grid .field select{padding:9px;font-size:11px}.range-field label{display:flex;justify-content:space-between}.range-field input{padding:0;accent-color:#a95349}.color-field{display:flex;align-items:center;justify-content:space-between;margin:0 0 12px;color:#5e554f;font-size:10px;font-weight:700}.color-field input{width:34px;height:28px;border:1px solid var(--line);border-radius:8px;background:white;padding:2px}.check-field{display:flex;align-items:center;gap:7px;margin:0 0 12px;color:#5e554f;font-size:10px}.check-field input{accent-color:#a95349}
+.reader-cover{text-align:center}.reader-cover h1{margin:10px 0;font:400 clamp(38px,7vw,58px)/1.05 'DM Serif Display',serif;letter-spacing:-.03em}.reader-cover p{margin:0 auto 26px;color:var(--muted);font-size:14px;line-height:1.7}.reader-emoji-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;max-width:660px;margin:0 auto 22px}.reader-emoji{display:grid;place-items:center;aspect-ratio:1;border:1px solid #fff;background:#fff9f3d9;border-radius:22px;box-shadow:0 10px 30px #6046310b;font-size:clamp(32px,6vw,52px);transition:transform .18s,border-color .18s,box-shadow .18s}.reader-emoji:hover{transform:translateY(-4px) rotate(-3deg);box-shadow:0 16px 32px #60463118}.reader-emoji[aria-pressed=true]{border-color:#c98779;box-shadow:0 0 0 4px #c9877926,0 14px 30px #60463112;transform:translateY(-3px)}.reader-open{border:0;border-radius:999px;background:#a95349;color:#fff;padding:14px 25px;font-weight:700;box-shadow:0 10px 24px #a9534930;transition:transform .15s,opacity .15s}.reader-open:not(:disabled):hover{transform:translateY(-2px)}.reader-open:disabled{opacity:.48;cursor:not-allowed}.reader-content{animation:letter-arrive .35s ease both}.reader-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}.reader-back{border:1px solid #dfcfc4;border-radius:999px;background:#fff9f3;color:#6a5b52;padding:11px 17px;font-size:12px;font-weight:700}.reader-shell.hidden,.reader-cover.hidden,.reader-content.hidden{display:none!important}@keyframes letter-arrive{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@media(max-width:520px){.reader-emoji-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.reader-emoji{border-radius:18px}.reader-cover p{max-width:320px}}@media(prefers-reduced-motion:reduce){.reader-content{animation:none}.reader-emoji,.reader-open{transition:none}}
+.site-credit{margin:0 auto;padding:0 16px 24px;text-align:center;color:#81766f;font-size:11px;letter-spacing:.04em}.site-credit span{color:#a95349;font-weight:700}
+.reader-picker{display:flex;align-items:center;justify-content:center;gap:clamp(18px,5vw,42px);margin:18px auto 19px}.reader-emoji-grid{display:grid;place-items:center;width:clamp(154px,25vw,194px);height:clamp(154px,25vw,194px);margin:0;background:radial-gradient(circle at 50% 42%,#fffdf9 0,#fff8f0 53%,#f4e2d8 100%);border:1px solid #fff;border-radius:50%;box-shadow:0 18px 44px #9b66501a,inset 0 0 0 8px #fff9;overflow:visible}.reader-emoji{display:none;width:100%;height:100%;place-items:center;padding:0;border:0;border-radius:50%;background:transparent;box-shadow:none;font-size:clamp(82px,14vw,112px);line-height:1;transform-origin:50% 65%;animation:reader-float 3s ease-in-out infinite;filter:drop-shadow(0 8px 8px #79514220)}.reader-emoji[aria-pressed=true]{display:grid;border:0;box-shadow:none;transform:none}.reader-emoji[aria-pressed=true]:hover{transform:scale(1.08) rotate(-5deg)}.reader-picker-arrow{display:grid;place-items:center;width:42px;height:42px;border:1px solid #fff;border-radius:50%;background:#fff9f3;color:#a95349;font-size:24px;line-height:1;box-shadow:0 8px 20px #60463110;transition:transform .2s,background .2s,box-shadow .2s}.reader-picker-arrow:hover{transform:scale(1.1);background:#fff;box-shadow:0 10px 24px #60463118}.reader-picker-arrow:focus-visible,.reader-emoji:focus-visible{outline:3px solid #c98779;outline-offset:4px}.reader-selection-hint{margin:0 auto 22px!important;color:#a18e81!important;font-size:11px!important;letter-spacing:.03em}.reader-open{transition:transform .2s,box-shadow .2s}.reader-open:not(:disabled):hover{transform:translateY(-2px);box-shadow:0 14px 30px #a953493b}@keyframes reader-float{0%,100%{translate:0 1px;rotate:-3deg}50%{translate:0 -9px;rotate:3deg}}@media(max-width:520px){.reader-picker{gap:clamp(14px,6vw,24px)}.reader-emoji-grid{width:164px;height:164px}.reader-emoji{font-size:92px}.reader-picker-arrow{width:38px;height:38px}.reader-selection-hint{margin-bottom:20px!important}}@media(prefers-reduced-motion:reduce){.reader-emoji{animation:none}.reader-open,.reader-picker-arrow{transition:none}}
+.reader-emoji-grid{grid-template-columns:1fr;gap:0}
+</style>
+</head>
+<body>
+  <main class="shell" id="maker">
+    <header class="topbar"><div class="brand"><span class="brand-mark" aria-hidden="true">✉</span> dear, little letter</div><div class="top-note">A small place for the words that matter.</div></header>
+    <section class="intro"><div class="eyebrow">A note, made by you</div><h1>Some things are better<br>said in a letter.</h1><p>Write what is in your heart, make it feel like yours, then send a little link.</p></section>
+    <div class="workspace">
+      <section class="panel" aria-label="Letter editor">
+        <div class="panel-heading"><h2>Your letter</h2><span class="step">MAKE IT YOURS</span></div>
+        <div class="field"><label for="recipient">Their name</label><input id="recipient" maxlength="60" placeholder="Who is this for?" autocomplete="off"></div>
+        <div class="field"><label for="title">A little title</label><input id="title" maxlength="80" placeholder="A few words for you" autocomplete="off"></div>
+        <div class="field"><label for="message">Your words</label><textarea id="message" maxlength="2400" placeholder="Take your time. There is no perfect way to say it."></textarea></div>
+        <div class="field"><label for="sender">From</label><input id="sender" maxlength="60" placeholder="Your name" autocomplete="off"></div>
+<div class="theme-label">Choose a mood</div>
+<div class="themes" role="group" aria-label="Letter color theme">
+<button class="theme" data-theme="rose" aria-label="Rose theme" aria-pressed="true"></button><button class="theme" data-theme="lavender" aria-label="Lavender theme" aria-pressed="false"></button><button class="theme" data-theme="sea" aria-label="Sea glass theme" aria-pressed="false"></button><button class="theme" data-theme="sun" aria-label="Soft sunlight theme" aria-pressed="false"></button>
+</div>
+<div class="field"><label for="decoration">Choose a cute sticker</label><select id="decoration"><option value="♡">Open heart ♡</option><option value="🐱">Cute cat 🐱</option><option value="🦋">Butterfly 🦋</option><option value="🌸">Cherry blossom 🌸</option><option value="🌷">Tulip 🌷</option><option value="🐰">Bunny 🐰</option><option value="🧸">Teddy bear 🧸</option><option value="🍓">Strawberry 🍓</option><option value="🐝">Little bee 🐝</option><option value="🌈">Rainbow 🌈</option><option value="✿">Flower ✿</option><option value="✦">Sparkle ✦</option><option value="☾">Moon ☾</option><option value="☁">Cloud ☁</option><option value="❀">Blossom ❀</option><option value="none">No decoration</option></select></div>
+<details class="customize">
+<summary>More ways to customize <span>＋</span></summary>
+<div class="custom-grid">
+<div class="field"><label for="font">Letter font</label><select id="font"><option value="serif">Elegant serif</option><option value="sans">Clean &amp; simple</option><option value="handwritten">Handwritten</option><option value="mono">Typewriter</option></select></div>
+<div class="field"><label for="alignment">Text alignment</label><select id="alignment"><option value="left">Left</option><option value="center">Center</option><option value="justify">Justified</option></select></div>
+<div class="field range-field"><label for="text-size">Message size <output id="size-value">14px</output></label><input id="text-size" type="range" min="12" max="22" value="14"></div>
+<label class="color-field">Paper color<input id="paper-color" type="color" value="#fffdf9"></label>
+            <label class="color-field">Ink color<input id="ink-color" type="color" value="#534943"></label>
+            <label class="color-field">Accent color<input id="accent-color" type="color" value="#bb756d"></label>
+            <label class="check-field"><input id="lined-paper" type="checkbox"> Add writing lines</label>
+          </div>
+        </details>
+        <div class="editor-actions"><button class="button button-primary" id="create-link">Make a letter link <span aria-hidden="true">↗</span></button><button class="button button-secondary" id="clear-form">Clear</button></div>
+      </section>
+      <section class="preview-wrap" aria-label="Live letter preview">
+        <div class="preview-label"><span>YOUR LITTLE LETTER</span><span class="live-dot">Live preview</span></div>
+        <article class="letter-card" id="letter-card" data-theme="rose">
+          <div class="letter-inner"><div class="letter-ornament" id="preview-decoration" aria-hidden="true">♡</div><p class="to-line" id="preview-to">A little note for someone special</p><h2 class="letter-title" id="preview-title">A few words for you</h2><div class="letter-copy" id="preview-message">Your words will find their place here. Start writing and watch your letter come to life.</div><p class="letter-signoff" id="preview-from">With care,</p><p class="letter-foot">written with a little extra love</p></div>
+        </article>
+<div class="share-panel" id="share-panel" aria-live="polite"><p>Your letter is ready to share.</p><div class="link-row"><input id="share-url" readonly aria-label="Shareable letter link"><button id="copy-link">Copy link</button></div><button class="download-letter" id="download-letter">Or download a letter file</button></div>
+<p class="privacy">Letters are carried inside the link or downloaded file, not stored on a server. Share the file directly without an account, or publish this page online to send a clickable link.</p>
+      </section>
+    </div>
+  </main>
+<div class="reader-shell hidden" id="reader"><article class="reader-card">
+<section class="reader-cover" id="reader-cover" aria-labelledby="reader-heading"><div class="eyebrow">A little something for you</div><h1 id="reader-heading">Someone wrote you a letter.</h1><p>Pick a little symbol, then open your letter.</p><div class="reader-picker"><button class="reader-picker-arrow" type="button" data-step="-1" aria-label="Previous symbol">‹</button><div class="reader-emoji-grid" id="reader-emoji-grid" role="group" aria-label="Choose a letter symbol">
+<button class="reader-emoji" type="button" data-decoration="♡" aria-label="Heart" aria-pressed="true">♡</button><button class="reader-emoji" type="button" data-decoration="🐱" aria-label="Cat" aria-pressed="false">🐱</button><button class="reader-emoji" type="button" data-decoration="🦋" aria-label="Butterfly" aria-pressed="false">🦋</button><button class="reader-emoji" type="button" data-decoration="🌸" aria-label="Cherry blossom" aria-pressed="false">🌸</button><button class="reader-emoji" type="button" data-decoration="🌷" aria-label="Tulip" aria-pressed="false">🌷</button><button class="reader-emoji" type="button" data-decoration="🐰" aria-label="Bunny" aria-pressed="false">🐰</button><button class="reader-emoji" type="button" data-decoration="🧸" aria-label="Teddy bear" aria-pressed="false">🧸</button><button class="reader-emoji" type="button" data-decoration="🍓" aria-label="Strawberry" aria-pressed="false">🍓</button><button class="reader-emoji" type="button" data-decoration="🐝" aria-label="Bee" aria-pressed="false">🐝</button><button class="reader-emoji" type="button" data-decoration="🌈" aria-label="Rainbow" aria-pressed="false">🌈</button><button class="reader-emoji" type="button" data-decoration="✿" aria-label="Flower" aria-pressed="false">✿</button><button class="reader-emoji" type="button" data-decoration="✦" aria-label="Sparkle" aria-pressed="false">✦</button><button class="reader-emoji" type="button" data-decoration="☾" aria-label="Moon" aria-pressed="false">☾</button><button class="reader-emoji" type="button" data-decoration="☁" aria-label="Cloud" aria-pressed="false">☁</button><button class="reader-emoji" type="button" data-decoration="❀" aria-label="Blossom" aria-pressed="false">❀</button>
+</div><button class="reader-picker-arrow" type="button" data-step="1" aria-label="Next symbol">›</button></div><p class="reader-selection-hint" aria-live="polite">Tap the symbol or arrows to change it</p><button class="reader-open" id="reader-open" type="button">Open your letter <span aria-hidden="true">↗</span></button></section>
+<section class="reader-content hidden" id="reader-content" aria-labelledby="reader-heading-opened"><div class="eyebrow" style="text-align:center">A little something for you</div><h1 id="reader-heading-opened" style="margin:8px 0 24px;text-align:center;font:400 clamp(34px,7vw,52px)/1.1 'DM Serif Display',serif">Someone wrote you a letter.</h1><article class="letter-card" id="reader-letter" data-theme="rose"><div class="letter-inner"><div class="letter-ornament" id="reader-decoration" aria-hidden="true">♡</div><p class="to-line" id="reader-to"></p><h2 class="letter-title" id="reader-title"></h2><div class="letter-copy" id="reader-message"></div><p class="letter-signoff" id="reader-from"></p><p class="letter-foot">written with a little extra love</p></div></article><div class="reader-actions"><button class="reader-back" id="reader-back" type="button">Back to symbols</button><button class="reader-back" id="write-own" type="button">Make a letter of your own</button></div></section>
+</article></div>
+<footer class="site-credit">Made with care by <span>Arup</span></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>
+    const fields = { recipient: document.querySelector('#recipient'), title: document.querySelector('#title'), message: document.querySelector('#message'), sender: document.querySelector('#sender'), font: document.querySelector('#font'), alignment: document.querySelector('#alignment'), textSize: document.querySelector('#text-size'), decoration: document.querySelector('#decoration'), paper: document.querySelector('#paper-color'), ink: document.querySelector('#ink-color'), accent: document.querySelector('#accent-color'), lined: document.querySelector('#lined-paper') };
+    const themes = [...document.querySelectorAll('.theme')];
+    const preview = document.querySelector('#letter-card');
+    const palettes = { rose: ['#fffdf9', '#534943', '#bb756d'], lavender: ['#fdfbff', '#534943', '#887aa8'], sea: ['#fbfefc', '#534943', '#648d84'], sun: ['#fffdf6', '#534943', '#b58d45'] };
+    let theme = 'rose';
+    let toastTimer;
+
+    function say(text) {
+      const toast = document.querySelector('#toast');
+      toast.textContent = text;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
+    }
+
+    function getLetter() {
+      return { recipient: fields.recipient.value.trim(), title: fields.title.value.trim(), message: fields.message.value.trim(), sender: fields.sender.value.trim(), font: fields.font.value, alignment: fields.alignment.value, textSize: Number(fields.textSize.value), decoration: fields.decoration.value, paper: fields.paper.value, ink: fields.ink.value, accent: fields.accent.value, lined: fields.lined.checked, theme };
+    }
+
+    function renderLetter(data, prefix) {
+      const el = (name) => document.querySelector(`#${prefix}-${name}`);
+      const card = document.querySelector(prefix === 'preview' ? '#letter-card' : '#reader-letter');
+      card.dataset.theme = data.theme;
+      card.style.setProperty('--paper', data.paper || '#fffdf9');
+      card.style.setProperty('--letter-ink', data.ink || '#534943');
+      card.style.setProperty('--letter-accent', data.accent || '#bb756d');
+      const decoration = document.querySelector(`#${prefix}-decoration`);
+      if (decoration) decoration.textContent = data.decoration === 'none' ? '' : (data.decoration || '♡');
+      el('to').textContent = data.recipient ? `A little note for ${data.recipient}` : 'A little note for someone special';
+      el('title').textContent = data.title || 'A few words for you';
+      el('message').textContent = data.message || 'Your words will find their place here. Start writing and watch your letter come to life.';
+      el('message').classList.remove('serif', 'handwritten', 'sans', 'mono', 'lined');
+      el('message').classList.add(['serif', 'handwritten', 'sans', 'mono'].includes(data.font) ? data.font : 'serif');
+      if (data.lined) el('message').classList.add('lined');
+      el('message').style.textAlign = ['left', 'center', 'justify'].includes(data.alignment) ? data.alignment : 'left';
+      el('message').style.fontSize = `${Math.max(12, Math.min(22, Number(data.textSize) || 14))}px`;
+      el('from').textContent = data.sender ? `With care, ${data.sender}` : 'With care,';
+    }
+
+    function updatePreview() { renderLetter(getLetter(), 'preview'); }
+    Object.values(fields).forEach(field => field.addEventListener('input', () => {
+      document.querySelector('#size-value').value = `${fields.textSize.value}px`;
+      updatePreview();
+    }));
+    themes.forEach(button => button.addEventListener('click', () => {
+      theme = button.dataset.theme;
+      [fields.paper.value, fields.ink.value, fields.accent.value] = palettes[theme];
+      themes.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      updatePreview();
+    }));
+
+    function encodeLetter(data) {
+      const bytes = new TextEncoder().encode(JSON.stringify(data));
+      let binary = '';
+      bytes.forEach(byte => binary += String.fromCharCode(byte));
+      return btoa(binary).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/g, '');
+    }
+
+function decodeLetter(encoded) {
+const base64 = encoded.replace(/-/g, '+').replace(/_/g, '/');
+const binary = atob(base64.padEnd(Math.ceil(base64.length / 4) * 4, '='));
+const bytes = Uint8Array.from(binary, char => char.charCodeAt(0));
+const data = JSON.parse(new TextDecoder().decode(bytes));
+const decorations = ['♡', '🐱', '🦋', '🌸', '🌷', '🐰', '🧸', '🍓', '🐝', '🌈', '✿', '✦', '☾', '☁', '❀', 'none'];
+if (data && typeof data === 'object') {
+data.font = data.font || (data.style === 'handwritten' ? 'handwritten' : 'serif');
+data.alignment = data.alignment || 'left';
+data.textSize = data.textSize || 14;
+data.decoration = data.decoration || '♡';
+data.paper = data.paper || palettes[data.theme]?.[0] || '#fffdf9';
+data.ink = data.ink || '#534943';
+data.accent = data.accent || palettes[data.theme]?.[2] || '#bb756d';
+data.lined = data.lined === true;
+}
+if (!data || typeof data !== 'object' || !['rose', 'lavender', 'sea', 'sun'].includes(data.theme) || !['serif', 'handwritten', 'sans', 'mono'].includes(data.font) || !['left', 'center', 'justify'].includes(data.alignment) || !decorations.includes(data.decoration) || typeof data.lined !== 'boolean' || !Number.isFinite(data.textSize) || !/^#[0-9a-f]{6}$/i.test(data.paper) || !/^#[0-9a-f]{6}$/i.test(data.ink) || !/^#[0-9a-f]{6}$/i.test(data.accent)) throw new Error('Invalid letter');
+for (const key of ['recipient', 'title', 'message', 'sender']) if (typeof data[key] !== 'string') throw new Error('Invalid letter');
+return data;
+}
+
+    document.querySelector('#create-link').addEventListener('click', () => {
+      const data = getLetter();
+      if (!data.message) { fields.message.focus(); say('Write a few words before making your link.'); return; }
+      const url = `${location.href.split('#')[0]}#letter=${encodeLetter(data)}`;
+      document.querySelector('#share-url').value = url;
+      document.querySelector('#share-panel').classList.add('show');
+      document.querySelector('#share-panel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      if (location.protocol === 'file:') say('Link made. Publish this page for others to open it.');
+      else say('Your letter link is ready.');
+    });
+
+document.querySelector('#copy-link').addEventListener('click', async () => {
+const input = document.querySelector('#share-url');
+try { await navigator.clipboard.writeText(input.value); }
+catch { input.select(); document.execCommand('copy'); }
+say('Link copied to clipboard.');
+});
+
+document.querySelector('#download-letter').addEventListener('click', () => {
+const data = encodeLetter(getLetter());
+const standalone = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="letter-data" content="${data}"><title>A little letter for you</title><style>body{margin:0;padding:32px 16px;background:#f6eee7;color:#302b29;font:16px/1.7 Georgia,serif}.letter{--paper:#fffdf9;--letter-ink:#534943;box-sizing:border-box;max-width:680px;min-height:460px;margin:30px auto;padding:52px clamp(24px,8vw,76px);border:1px solid #e9dfd6;border-radius:5px;background:var(--paper);box-shadow:0 20px 60px #60463114;color:var(--letter-ink)}.ornament{text-align:center;color:var(--letter-accent);font-size:28px}.to{text-align:center;color:var(--letter-accent);font:12px Arial,sans-serif}.title{text-align:center;font-weight:400}.message{white-space:pre-wrap;line-height:1.8}.foot{text-align:center;color:#81766f;font:10px Arial,sans-serif;letter-spacing:.1em}.invalid{max-width:680px;margin:auto;padding:24px;background:#fff9f3;border-radius:12px}</style></head><body><main><div id="letter"></div></main><scr` + `ipt>try{const s=document.querySelector('meta[name="letter-data"]').content;const b=atob(s.replace(/-/g,'+').replace(/_/g,'/').padEnd(Math.ceil(s.length/4)*4,'='));const d=JSON.parse(new TextDecoder().decode(Uint8Array.from(b,c=>c.charCodeAt(0))));const safe=(v)=>String(v||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));document.title=d.recipient?'A letter for '+d.recipient:'A little letter for you';document.querySelector('#letter').innerHTML='<article class="letter" style="--paper:'+safe(d.paper)+';--letter-ink:'+safe(d.ink)+';--letter-accent:'+safe(d.accent)+'"><div class="ornament">'+(d.decoration==='none'?'':safe(d.decoration||'♡'))+'</div><p class="to">A little note for '+safe(d.recipient||'someone special')+'</p><h1 class="title">'+safe(d.title||'A few words for you')+'</h1><div class="message" style="font-family:'+(d.font==='handwritten'?'cursive':d.font==='sans'?'Arial,sans-serif':d.font==='mono'?'monospace':'Georgia,serif')+';text-align:'+safe(d.alignment||'left')+';font-size:'+Math.max(12,Math.min(22,Number(d.textSize)||14))+'px">'+safe(d.message||'')+'</div><p class="to">With care, '+safe(d.sender||'')+'</p><p class="foot">written with a little extra love</p></article>'; }catch{document.querySelector('#letter').innerHTML='<p class="invalid">This letter file could not be opened.</p>';}</scr` + `ipt></body></html>`;
+const blob = new Blob([standalone], { type: 'text/html;charset=utf-8' });
+const link = document.createElement('a');
+link.href = URL.createObjectURL(blob);
+link.download = `letter-for-${(fields.recipient.value.trim() || 'you').toLowerCase().replace(/[^a-z0-9]+/g, '-')}.html`;
+link.click();
+URL.revokeObjectURL(link.href);
+say('Letter file downloaded. Attach it to a message to share.');
+});
+
+    document.querySelector('#clear-form').addEventListener('click', () => {
+      fields.recipient.value = ''; fields.title.value = ''; fields.message.value = ''; fields.sender.value = '';
+      fields.font.value = 'serif'; fields.alignment.value = 'left'; fields.textSize.value = 14; fields.decoration.value = '♡'; fields.paper.value = '#fffdf9'; fields.ink.value = '#534943'; fields.accent.value = '#bb756d'; fields.lined.checked = false;
+      document.querySelector('#size-value').value = '14px';
+      theme = 'rose';
+      themes.forEach(item => item.setAttribute('aria-pressed', String(item.dataset.theme === theme)));
+      document.querySelector('#share-panel').classList.remove('show');
+      updatePreview();
+    });
+
+    updatePreview();
+
+document.querySelector('#write-own').addEventListener('click', () => {
+history.replaceState(null, '', location.href.split('#')[0]);
+document.querySelector('#reader').classList.add('hidden');
+document.querySelector('#maker').classList.remove('hidden');
+document.title = 'Dear, little letter';
+});
+
+const readerCover = document.querySelector('#reader-cover');
+const readerContent = document.querySelector('#reader-content');
+const readerEmojiButtons = [...document.querySelectorAll('.reader-emoji')];
+let readerDecoration = '♡';
+
+function selectReaderEmoji(index) {
+ const nextIndex = ((index % readerEmojiButtons.length) + readerEmojiButtons.length) % readerEmojiButtons.length;
+ const button = readerEmojiButtons[nextIndex];
+ readerDecoration = button.dataset.decoration;
+ readerEmojiButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+}
+
+readerEmojiButtons.forEach((button, index) => button.addEventListener('click', () => selectReaderEmoji(index)));
+document.querySelectorAll('.reader-picker-arrow').forEach(button => button.addEventListener('click', () => {
+ const selectedIndex = readerEmojiButtons.findIndex(item => item.dataset.decoration === readerDecoration);
+ selectReaderEmoji(selectedIndex + Number(button.dataset.step));
+}));
+
+document.querySelector('#reader-open').addEventListener('click', () => {
+const ornament = document.querySelector('#reader-decoration');
+ornament.textContent = readerDecoration;
+readerCover.classList.add('hidden');
+readerContent.classList.remove('hidden');
+document.querySelector('#reader-back').focus();
+});
+
+document.querySelector('#reader-back').addEventListener('click', () => {
+readerContent.classList.add('hidden');
+readerCover.classList.remove('hidden');
+document.querySelector('#reader-open').focus();
+});
+
+const match = location.hash.match(/^#letter=([\w-]+)$/) || (document.querySelector('meta[name="letter-data"]')?.content || '').match(/^([\w-]+)$/);
+    if (match) {
+      try {
+const letter = decodeLetter(match[1]);
+document.querySelector('#maker').classList.add('hidden');
+document.querySelector('#reader').classList.remove('hidden');
+renderLetter(letter, 'reader');
+readerDecoration = letter.decoration === 'none' ? '♡' : letter.decoration;
+const selectedEmojiIndex = readerEmojiButtons.findIndex(button => button.dataset.decoration === readerDecoration);
+selectReaderEmoji(selectedEmojiIndex < 0 ? 0 : selectedEmojiIndex);
+document.title = letter.recipient ? `A letter for ${letter.recipient}` : 'A little letter for you';
+      } catch {
+        say('This letter link seems to be incomplete or invalid.');
+      }
+    }
+  </script>
+</body>
+</html>
